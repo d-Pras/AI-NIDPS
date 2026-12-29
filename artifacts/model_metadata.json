@@ -1,0 +1,30 @@
+{
+  "algorithm": "RandomForestClassifier",
+  "classes": [
+    "BENIGN",
+    "BOT",
+    "DDOS",
+    "DOS GOLDENEYE",
+    "DOS HULK",
+    "DOS SLOWHTTPTEST",
+    "DOS SLOWLORIS",
+    "FTP-PATATOR",
+    "HEARTBLEED",
+    "INFILTRATION",
+    "PORTSCAN",
+    "SSH-PATATOR",
+    "WEB ATTACK \ufffd BRUTE FORCE",
+    "WEB ATTACK \ufffd SQL INJECTION",
+    "WEB ATTACK \ufffd XSS"
+  ],
+  "feature_count": 78,
+  "train_rows": 175609,
+  "test_rows": 58537,
+  "accuracy": 0.994857953089499,
+  "macro_precision": 0.9459081182525112,
+  "macro_recall": 0.8697373407755283,
+  "macro_f1": 0.8874555003072546,
+  "macro_fpr_ovr": 0.00039585175983602463,
+  "split": "stratified random 75/25",
+  "random_state": 42
+}
