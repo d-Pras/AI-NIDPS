@@ -1,0 +1,17 @@
+services:
+  nidps-api:
+    build: .
+    container_name: ai-nidps-api
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./artifacts:/app/artifacts:ro
+      - ./logs:/app/logs
+    restart: unless-stopped
+    networks:
+      - nidps-lab
+
+networks:
+  nidps-lab:
+    driver: bridge
+    internal: true
